@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-ground="sky" data-buttons="solid" data-motion>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SpeakFree: native macOS voice dictation with Google Gemini</title>
+  <meta name="description" content="Hold Fn, speak naturally, and release. SpeakFree transcribes speech and inserts formatted text directly at your cursor across macOS, powered by Google Gemini.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SpeakFree: native macOS voice dictation with Google Gemini">
+  <meta property="og:description" content="Open-source macOS voice dictation utility. Hold Fn, speak, and release to insert text at your cursor via Google Gemini.">
+  <meta property="og:image" content="/logo-showcase.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/logo-mark.png" type="image/png" sizes="128x128">
+  <link rel="apple-touch-icon" href="/logo-mark.png">
+  <meta name="theme-color" content="#101014">
+  <meta name="site-kind" content="software">
+  <meta name="page-type" content="software">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght,ROND@6..144,400..700,0..100&family=Google+Sans+Code:wght@400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/system.css">
+  <link rel="stylesheet" href="/assets/ui/cards.css">
+  <link rel="stylesheet" href="/assets/motion/motion.css">
+  <link rel="stylesheet" href="/assets/backgrounds/backgrounds.css">
+  <link rel="stylesheet" href="/assets/layout/layout.css">
+  <link rel="stylesheet" href="/assets/icons/icon.css">
+  <link rel="stylesheet" href="/assets/moments/word-highlight/moment.css">
+  <style>
+    :root {
+      --p-bg: #101014;
+      --p-surface: #1B1B23;
+      --p-ink: #F0F2F8;
+      --p-muted: #A3A3B5;
+      --p-accent: #4285F4;
+      --p-accent-ink: #101014;
+      --p-action: #4285F4;
+      --p-action-ink: #101014;
+      --p-inv-bg: #101014;
+      --p-inv-surface: #1B1B23;
+      --p-inv-ink: #F0F2F8;
+      --p-inv-muted: #A3A3B5;
+      --p-inv-accent: #4285F4;
+      --p-inv-accent-ink: #101014;
+      --p-inv-action: #4285F4;
+      --p-inv-action-ink: #101014;
+      --font-display: "Google Sans Flex", system-ui, -apple-system, sans-serif;
+      --font-text: "Google Sans Flex", system-ui, -apple-system, sans-serif;
+      --font-mono: "Google Sans Code", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      --display-weight: 500;
+      --display-tracking: -0.03em;
+      --display-tracking-xl: -0.04em;
+    }
+  </style>
+  <script>try{var t=localStorage.getItem('speakfree-theme');if(t==='light'||t==='dark'){document.documentElement.dataset.theme=t;document.documentElement.dataset.tone=t;}}catch{}</script>
+  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <script src="/assets/backgrounds/backgrounds.js"></script>
+  <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+  <link rel="modulepreload" href="/assets/moments/moments.js">
+  <link rel="modulepreload" href="/assets/moments/lib.js">
+  <link rel="modulepreload" href="/assets/moments/word-highlight/moment.js">
+</head>
+<body>
+  <div id="root" hidden></div>
+  <script type="module" src="/src/main.jsx"></script>
+  <script type="module" src="/assets/layout/layout.js"></script>
+</body>
+</html>

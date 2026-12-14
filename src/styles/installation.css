@@ -1,0 +1,78 @@
+#installation {
+  --action: var(--sf-accent-periwinkle);
+  --action-ink: #101014;
+}
+
+#installation .section-head {
+  margin-bottom: 0;
+}
+
+.sf-setup {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-6) var(--column-gap);
+  overflow-wrap: anywhere;
+}
+
+.sf-setup > div > p,
+.sf-setup ol,
+.sf-setup li + li {
+  margin-top: var(--s-4);
+}
+
+.sf-setup ol {
+  list-style: decimal;
+  padding-left: 1.4em;
+  margin-bottom: var(--s-4);
+}
+
+.sf-setup li {
+  padding-left: var(--s-2);
+}
+
+.sf-setup li::marker,
+.sf-setup-note {
+  color: var(--p-muted);
+}
+
+.sf-setup-note {
+  font-size: var(--t-small);
+  margin-bottom: var(--s-5);
+}
+
+.sf-setup :is(li, p) a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sf-setup details {
+  border-top: 1px solid var(--sf-border);
+}
+
+.sf-setup details:last-child {
+  border-bottom: 1px solid var(--sf-border);
+}
+
+.sf-setup summary {
+  padding-block: var(--s-3);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.sf-setup details[open] {
+  padding-bottom: var(--s-4);
+}
+
+.sf-setup details p {
+  font-size: var(--t-small);
+}
+
+.sf-setup details :is(p, .sf-install) + p {
+  margin-top: var(--s-3);
+}
+
+@media (max-width: 799px) {
+  .sf-setup {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
